@@ -31,3 +31,11 @@
 <div  align="left" style="display: flex; gap: 5px;">
   <img alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=couchpotato27&theme=tokyonight&show_icons=true&hide_border=true&layout=compact"/>
 </div>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/couchpotato27/couchpotato27/output/github-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/couchpotato27/couchpotato27/output/github-snake.svg"/>
+    <img alt="Snake" src="https://raw.githubusercontent.com/couchpotato27/couchpotato27/output/github-snake.svg"/>"/>
+  </picture>
+</div>
